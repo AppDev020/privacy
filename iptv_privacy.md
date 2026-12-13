@@ -125,7 +125,7 @@ Hebt u ingestemd met het delen van gebruiks- en diagnostische gegevens met Googl
 
 De app bewaart het volgende alleen op uw toestel.
 
-Providergegevens: het serveradres, de gebruikersnaam en het wachtwoord, of de afspeellijstlink en tv-gidslink die u invoert. Ze worden versleuteld bewaard (AES-256, met een sleutel in de Android Keystore). Hetzelfde geldt voor uw lijst met eerdere afspeellijstlinks, uw SubDL-sleutel en de pincode van het ouderlijk toezicht. De pincode wordt bewaard als hash met zout, nooit als de code zelf.
+Providergegevens: het serveradres, de gebruikersnaam en het wachtwoord, of de afspeellijstlink en tv-gidslink die u invoert. Ze worden versleuteld bewaard (AES-256, met een sleutel in de Android Keystore). Hetzelfde geldt voor uw lijst met eerdere afspeellijstlinks, uw SubDL-sleutel en de pincode van het ouderlijk toezicht. De pincode wordt bewaard als salted hash, nooit als de code zelf.
 
 Favorieten en kijkgedrag: uw favorieten, verborgen categorieën, de laatste zender die u keek, uw plek in films en afleveringen, welke afleveringen u zag en uw ondertiteltalen. Ze staan in de privéopslag van de app.
 
