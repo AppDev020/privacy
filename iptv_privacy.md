@@ -1,6 +1,6 @@
 # IPTV Player Privacy Policy
 
-_Last updated: 29 November 2026_
+_Last updated: 13 December 2026_
 
 English · [Nederlands](#privacybeleid-iptv-player)
 
@@ -12,7 +12,7 @@ IPTV Player plays live TV, radio, films and series from an IPTV provider that yo
 
 **In short**
 
-We have no servers for this app and no accounts with us. The app sends nothing to us. It has no analytics, no crash reporting and no ads. Everything the app stores stays on your device. The app connects to your IPTV provider and, only when you use these features, to SubDL, Cloudflare and your Chromecast (see "Where data goes").
+We have no servers for this app and no accounts with us. The app sends nothing to us. It has no analytics, no crash reporting and no ads. Everything the app stores stays on your device. The app connects to your IPTV provider and, only when you use these features, to SubDL, Cloudflare, your Chromecast and other devices on your local network (see "Where data goes").
 
 If you have agreed to share usage and diagnostics data with Google, Google Play may show us anonymous crash and performance statistics for the app. That runs through Google Play, not through the app.
 
@@ -46,12 +46,16 @@ Speed test (optional): only when you start it, the app downloads a test file fro
 
 Casting (optional): the app uses Google Cast, part of Google Play services, and Google's standard receiver. When you cast, the app gives the stream address to the Chromecast, which then fetches the stream itself. For many providers that address contains your username and password. Google Play services also looks for Chromecasts on your local network. Google processes that under the [Google Privacy Policy](https://policies.google.com/privacy).
 
+Remote control (optional): the app can find and control other devices on your local network, such as another device with this app, a Kodi or a Chromecast. To do this it announces itself on the network (mDNS) and runs a small web server on your device, protected by a six-digit code. For a Kodi, the app sends commands, and the text you type or dictate, to the address you entered. This connection is not encrypted. The Kodi address, username and password are stored encrypted on your device. When you dictate text, the speech recognizer of your device processes the sound; the app only receives the text. Nothing goes to us.
+
 **Permissions**
 
 The app does not ask for access to your contacts, location, microphone or camera. It declares these permissions:
 
 - Internet, to connect to your provider and the services above.
 - Foreground service for media playback and notifications, to keep playing when the app is in the background and to show the playback notification.
+- Notifications, to show that playback notification on Android versions that ask for permission first.
+- Access to devices on your local network, to find and control devices with the remote control (see above).
 
 **Parental control (optional)**
 
@@ -101,7 +105,7 @@ Privacy questions: appdev020@proton.me
 
 # Privacybeleid IPTV Player
 
-_Laatst bijgewerkt: 29 november 2026_
+_Laatst bijgewerkt: 13 december 2026_
 
 [English](#iptv-player-privacy-policy) · Nederlands
 
@@ -113,7 +117,7 @@ IPTV Player speelt live tv, radio, films en series af van een IPTV-provider die 
 
 **Kort samengevat**
 
-Wij hebben geen servers voor deze app en geen accounts bij ons. De app stuurt niets naar ons. Er zijn geen analyses, geen crashmeldingen en geen advertenties. Alles wat de app bewaart, blijft op uw toestel. De app maakt verbinding met uw IPTV-provider en, alleen als u deze functies gebruikt, met SubDL, Cloudflare en uw Chromecast (zie "Waar gegevens heen gaan").
+Wij hebben geen servers voor deze app en geen accounts bij ons. De app stuurt niets naar ons. Er zijn geen analyses, geen crashmeldingen en geen advertenties. Alles wat de app bewaart, blijft op uw toestel. De app maakt verbinding met uw IPTV-provider en, alleen als u deze functies gebruikt, met SubDL, Cloudflare, uw Chromecast en andere toestellen op uw lokale netwerk (zie "Waar gegevens heen gaan").
 
 Hebt u ingestemd met het delen van gebruiks- en diagnostische gegevens met Google, dan kan Google Play ons anonieme crash- en prestatiecijfers van de app tonen. Dat loopt via Google Play, niet via de app.
 
@@ -147,12 +151,16 @@ Snelheidstest (optioneel): alleen als u hem start, downloadt de app een testbest
 
 Casten (optioneel): de app gebruikt Google Cast, onderdeel van Google Play-services, en de standaardreceiver van Google. Als u cast, geeft de app het streamadres door aan de Chromecast, die de stream zelf ophaalt. Bij veel providers bevat dat adres uw gebruikersnaam en wachtwoord. Google Play-services zoekt ook naar Chromecasts op uw lokale netwerk. Google verwerkt dat volgens het [privacybeleid van Google](https://policies.google.com/privacy).
 
-**Rechten**
+Afstandsbediening (optioneel): de app kan andere toestellen op uw lokale netwerk zoeken en bedienen, zoals een ander toestel met deze app, een Kodi of een Chromecast. Daarvoor maakt ze zichzelf bekend op het netwerk (mDNS) en draait ze een kleine webserver op uw toestel, beveiligd met een code van zes cijfers. Bij een Kodi stuurt de app opdrachten, en de tekst die u typt of inspreekt, naar het adres dat u invoerde. Die verbinding is niet versleuteld. Het Kodi-adres, de gebruikersnaam en het wachtwoord worden versleuteld op uw toestel bewaard. Als u tekst inspreekt, verwerkt de spraakherkenner van uw toestel het geluid; de app ontvangt alleen de tekst. Er gaat niets naar ons.
+
+**Toestemmingen**
 
 De app vraagt geen toegang tot uw contacten, locatie, microfoon of camera. Ze meldt deze rechten aan:
 
 - Internet, om verbinding te maken met uw provider en de diensten hierboven.
 - Voorgrondservice voor het afspelen van media en meldingen, om door te spelen als de app op de achtergrond staat en om de afspeelmelding te tonen.
+- Meldingen, om die afspeelmelding te tonen op Android-versies die eerst om toestemming vragen.
+- Toegang tot toestellen op uw lokale netwerk, om toestellen met de afstandsbediening te zoeken en te bedienen (zie hierboven).
 
 **Ouderlijk toezicht (optioneel)**
 
