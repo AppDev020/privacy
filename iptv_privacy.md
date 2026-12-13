@@ -26,7 +26,7 @@ Favourites and viewing: your favourites, hidden categories, the last channel you
 
 Cache: the app keeps the channel list, the TV guide and the film and series lists on your device so it starts faster. The channel list of a playlist account is stored encrypted, because its links can contain your login details. Downloaded subtitles are kept in the cache as well.
 
-No backup: the app is excluded from Android's cloud backup and device transfer. Your accounts and settings are not copied to Google Drive or to a new phone. On a new device you enter them again.
+Backup: the app is excluded from Android's automatic cloud backup and device transfer, so nothing is copied to Google Drive or to a new phone by itself. You can make a backup yourself under Other in the app. It holds your accounts, favourites, hidden categories, last channel, viewing progress and settings in one file, encrypted with a password you choose (AES-256). You choose where the file is saved. The app sends it nowhere; if you save it in a cloud service, that service handles the file under its own terms. The parental PIN and the remote control codes are not included. On a new device you restore the file with the same password, or you enter your accounts again.
 
 Logs: in the release version the app's own log messages are removed, so channel names and error details do not end up in the Android system log.
 
@@ -131,7 +131,7 @@ Favorieten en kijkgedrag: uw favorieten, verborgen categorieën, de laatste zend
 
 Cache: de app bewaart de zenderlijst, de tv-gids en de lijsten met films en series op uw toestel, zodat de app sneller start. De zenderlijst van een afspeellijstaccount wordt versleuteld bewaard, omdat de links daarin uw inloggegevens kunnen bevatten. Gedownloade ondertitels staan ook in de cache.
 
-Geen back-up: de app is uitgesloten van de cloudback-up en de toestelverhuizing van Android. Uw accounts en instellingen worden niet gekopieerd naar Google Drive of naar een nieuwe telefoon. Op een nieuw toestel voert u ze opnieuw in.
+Back-up: de app is uitgesloten van de automatische cloudback-up en de toestelverhuizing van Android, dus er wordt niets uit zichzelf gekopieerd naar Google Drive of naar een nieuwe telefoon. U kunt zelf een back-up maken bij Overig in de app. Die bevat uw accounts, favorieten, verborgen categorieën, laatste zender, kijkvoortgang en voorkeuren in één bestand, versleuteld met een wachtwoord dat u kiest (AES-256). U kiest zelf waar het bestand komt te staan. De app stuurt het nergens heen; bewaart u het bij een clouddienst, dan verwerkt die dienst het bestand volgens de eigen voorwaarden. De pincode van het ouderlijk toezicht en de codes van de afstandsbediening zitten er niet in. Op een nieuw toestel zet u het bestand terug met hetzelfde wachtwoord, of voert u uw accounts opnieuw in.
 
 Logboeken: in de releaseversie worden de eigen logmeldingen van de app verwijderd, zodat zendernamen en foutdetails niet in het Android-systeemlog terechtkomen.
 
